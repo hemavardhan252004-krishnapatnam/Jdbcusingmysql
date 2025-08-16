@@ -1,0 +1,73 @@
+with core java knowledge we can build Standalone applications
+
+
+What do we meant by standalone applications.
+--> the applications which are running on single machine are called as Standalone applications.
+eg: calculator,ms office ms word,note pad...
+
+if we want to develop web applications then we need to go for "Advance java".
+
+What do we meant by web applications?
+
+--> the applications which provide service over the web/internet are called as "WebApplications".
+
+  eg: gmail.com,fabcebook.com,yahoo.com etc..
+
+=====================================================================================================
+In java we can develop web applcations using the following technologies.
+
+    a) JDBC
+    b.)SERVELET
+    C.)JSP/THYMELEAF
+
+
+JDBC:
+     ---> For a java Application(Normal java class or Servelet) if we want to communicate with databse,then we need to go for JDBC
+          -->  JDBC stands for java Database Connectivity.
+        eg: to get mails information from database
+          : to get Astrology information from the databse.
+          : to get any data Adhar info etcc from Database.
+
+
+
+
+Servelet:
+      ---> whenever some processing logic is required then we need to go for servelet.
+           ---> servelet is meant for processing logic/Business Logic
+        eg: Verify user
+          : Communicate with the data base
+          :process end user data 
+
+
+
+JSP
+
+  ->whenever presentation logic is required to display something to the end user then we need to go for jsp 
+      -->"JSP stands for view Component."
+      eg: display login page
+      eg: display inbox page
+      eg: display error page
+      eg: display result page
+
+=========================================================================================================================================
+
+
+Steps  given by SUNMICROSYSTEM to establish connection with the database
+========================================================================
+
+    1==>Load and register the driver.
+    2==>Establish the connection eith Database.
+    3==>Create Statement Object and execute the Query
+    4==>Process the ResultSet
+    5==>Handle the SQLException if it gets generated.
+    6==>Close the connection
+
+=========================================================================================================================================
+
+
+step 1:
+    we need to load and register the driver as the Db requirement.
+    As per the Db spectification,we need to set the jre environment with the db environment.
+    Any class of Db vendor, we say it Driverclass,iff it has implemented a interface called "Driver"
+
+MYSQL======>The implementation class of MYSQL jar is "Driver".
